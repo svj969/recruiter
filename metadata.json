@@ -1,0 +1,6 @@
+{
+  "name": "SVJ & Jayam HR Hiring Dashboard",
+  "description": "Unified HR recruitment dashboard combining candidate database, SVJ Lasertech and Jayam Industry open requisitions, day-to-day HR activities, automated recruiter KPIs, department filtering, and weekly report exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
